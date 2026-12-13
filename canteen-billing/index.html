@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geetanjali Canteen</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            padding: 40px 15px;
+        }
+
+        .container {
+            max-width: 400px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px #ddd;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        label {
+            color: #555;
+            font-size: 14px;
+        }
+
+        input {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            box-sizing: border-box;
+            margin: 8px 0 20px;
+        }
+
+        input[type="number"] {
+            width: 55px;
+        }
+
+        .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 12px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #fff;
+            border: 1px solid #bbb;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background: #e8e8e8;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Geetanjali canteen</h2>
+
+    <form action="/bill" method="POST">
+
+        <label>Student name</label>
+
+        <input type="text" name="studentName"
+               placeholder="Enter student name"
+               required>
+
+        <div class="item">
+            <label>Item</label>
+            <label>Qty</label>
+        </div>
+
+        <div class="item">
+            <span>Veg biryani ₹120</span>
+            <input type="number" name="biryani"
+                   min="0" max="100" value="0" required>
+        </div>
+
+        <div class="item">
+            <span>Masala dosa ₹60</span>
+            <input type="number" name="dosa"
+                   min="0" max="100" value="0" required>
+        </div>
+
+        <div class="item">
+            <span>Tea ₹15</span>
+            <input type="number" name="tea"
+                   min="0" max="100" value="0" required>
+        </div>
+
+        <button type="submit">Generate bill</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
